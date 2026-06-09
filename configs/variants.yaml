@@ -1,0 +1,33 @@
+full:
+  physics.use_sensor_relative_motion: true
+  physics.use_frequency_spatial_constraint: true
+  physics.use_multiview_tree: true
+  model.freeze_imu_proj: true
+  train.use_pose_label: false
+
+no_fs:
+  physics.use_frequency_spatial_constraint: false
+
+no_rel:
+  physics.use_sensor_relative_motion: false
+  physics.use_frequency_spatial_constraint: false
+
+no_mvtk:
+  physics.use_multiview_tree: false
+
+no_uncertainty:
+  uncertainty.enabled: false
+  uncertainty.eval_samples: 0
+
+no_hybrid:
+  physics.objective_mode: raw_plus_latent
+  model.freeze_imu_proj: false
+  loss.w_latent: 0.0
+  loss.w_orientation: 10.0
+  loss.w_acc: 0.01
+
+latent_only:
+  physics.objective_mode: latent
+  loss.w_latent: 1.0
+  loss.latent_recon_acc_source: decoder
+  loss.w_orientation: 10.0

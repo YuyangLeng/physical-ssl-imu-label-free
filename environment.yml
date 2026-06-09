@@ -1,0 +1,16 @@
+name: phys-ssl-imu
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - pyyaml
+  - matplotlib
+  - pytest
+  - pip:
+      - torch
+      - tqdm

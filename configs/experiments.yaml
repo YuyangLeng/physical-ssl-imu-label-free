@@ -1,0 +1,14 @@
+main_mocap:
+  variants: [full]
+  sensor_sets: [six]
+  placement_modes: [known]
+
+sparse_reasoning:
+  variants: [full, no_mvtk, no_uncertainty]
+  sensor_sets: [six]
+  placement_modes: [known]
+
+placement_mode:
+  variants: [full]
+  sensor_sets: [six]
+  placement_modes: [known, unknown]

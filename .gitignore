@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+outputs/
+debug_outputs/
+checkpoints/
+wandb/
+runs/
+
+*.pt
+*.pth
+*.ckpt
+
+PRIVATE_*.md

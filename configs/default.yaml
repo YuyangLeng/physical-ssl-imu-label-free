@@ -1,0 +1,107 @@
+task: mocap
+dataset: dip
+experiment: main_mocap
+variant: full
+sensor_set: six
+placement_mode: known
+split: standard
+seed: 0
+
+paths:
+  dataset_dir: /workspace/datasets/dip_imu/converted_sparse6_belly_pelvis
+  pretrained_weights_url: ""
+  pretrained_weights_dir: pretrained
+  imu_proj_ckpt: pretrained/imu_proj_best.pt
+  c_s_pt: pretrained/dip_sparse6_c_s.pt
+  joint_limits_csv: pretrained/joint_angle_limits.csv
+  output_root: outputs
+
+train:
+  batch_size: 4
+  epochs: 12
+  lr: 1.0e-3
+  window_size: 1024
+  stride: 512
+  fps: 60
+  device: cuda
+  num_workers: 0
+  precision: fp32
+  use_pose_label: false
+  progress_every: 25
+
+model:
+  adapter_d_model: 128
+  adapter_depth: 4
+  adapter_heads: 4
+  n_bins: 31
+  rotation_output: axis_angle_bins
+  freeze_imu_proj: true
+  imu_proj_latent_mode: sensor_flat
+  use_skeleton_beta: true
+  skeleton_beta_dim: 10
+  skeleton_beta_max_scale: 0.10
+
+uncertainty:
+  enabled: true
+  eval_samples: 0
+  train_samples: 0
+  tau_gumbel: 1.0
+  tau_energy: 0.3
+
+physics:
+  objective_mode: raw_plus_latent
+  use_sensor_relative_motion: true
+  use_frequency_spatial_constraint: true
+  use_multiview_tree: false
+  multi_view_weight: 0.03
+  pose_downsample_factor: 2
+  acc_frame: sensor_minus_gravity
+  gravity_vector: "0,-9.81,0"
+
+placement:
+  mode: known
+  use_gumbel_softmax: true
+  temperature: 1.0
+  hard_gumbel: true
+  known_mode_use_one_hot: true
+  unknown_mode_learn_logits: true
+  supervise_placement: false
+  candidate_scope: none
+  candidate_joints:
+    L_LowArm: [18, 20, 16]
+    R_LowArm: [19, 21, 17]
+    L_LowLeg: [4, 7, 10]
+    R_LowLeg: [5, 8, 11]
+    Head: [15, 12]
+    Pelvis: [0, 1, 2]
+
+loss:
+  w_latent: 0.1
+  latent_recon_acc_source: input
+  w_orientation: 10.0
+  w_acc: 0.01
+  acc_zero_epochs: 0
+  acc_warmup_epochs: 1
+  acc_clip: 5.0
+  acc_huber_delta: 1.0
+  w_joint_limit: 0.05
+  w_hinge: 0.05
+  w_smooth: 0.001
+  w_combo: 1.0
+  combo_prior_mode: regularizer
+  combo_regularizer_start_epoch: 3
+  combo_regularizer_warmup_epochs: 6
+  w_sensor_bound: 0.01
+  w_mount_prior: 0.02
+  w_skeleton_beta_prior: 0.01
+  w_acc_comp_prior: 0.01
+  w_acc_comp_barrier: 0.0001
+
+features:
+  imu_clean_mode: basic
+  acc_compensation: true
+  acc_comp_limit: 3.0
+  acc_comp_barrier_start: 0.7
+  sensor_object_disentangle: true
+  sensor_object_rot_limit_deg: 10.0
+  sensor_object_trans_limit_m: 0.005

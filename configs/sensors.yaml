@@ -1,0 +1,27 @@
+sensor_sets:
+  six:
+    names: [L_LowArm, R_LowArm, L_LowLeg, R_LowLeg, Head, Pelvis]
+    smpl_joint_ids: [18, 19, 4, 5, 15, 0]
+  three:
+    names: [L_LowArm, R_LowArm, Pelvis]
+    smpl_joint_ids: [18, 19, 0]
+  two:
+    names: [L_LowArm, R_LowArm]
+    smpl_joint_ids: [18, 19]
+
+placement_candidates:
+  sparse6_default:
+    L_LowArm: [18, 20, 16]
+    R_LowArm: [19, 21, 17]
+    L_LowLeg: [4, 7, 10]
+    R_LowLeg: [5, 8, 11]
+    Head: [15, 12]
+    Pelvis: [0, 1, 2]
+  hands_pelvis:
+    L_LowArm: [18, 20, 16]
+    R_LowArm: [19, 21, 17]
+    Pelvis: [0, 1, 2]
+  # Override placement.candidate_joints in configs/*.yaml or from the CLI.
+  # Example:
+  #   --override 'placement.candidate_joints={"L_LowArm":[18,20],"Pelvis":[0,1,2]}'
+  user_defined: {}
