@@ -45,6 +45,24 @@ def masked_reconstruction_loss(pred, target, mask, sensor_count):
     return loss_masked, loss_all
 
 
+def corrupt_features(x, args, train):
+    if not train:
+        return x
+    out = x
+    if args.input_noise_std > 0:
+        out = out + torch.randn_like(out) * float(args.input_noise_std)
+    if args.feature_dropout_prob > 0:
+        keep = torch.rand_like(out) >= float(args.feature_dropout_prob)
+        out = out * keep.to(out.dtype)
+    if args.sensor_dropout_prob > 0:
+        channels = out.shape[-1] // int(args.sensor_count)
+        sensor = out.reshape(out.shape[0], out.shape[1], int(args.sensor_count), channels)
+        keep = torch.rand(out.shape[0], 1, int(args.sensor_count), 1, device=out.device) >= float(args.sensor_dropout_prob)
+        sensor = sensor * keep.to(sensor.dtype)
+        out = sensor.reshape_as(out)
+    return out
+
+
 def run_epoch(model, loader, opt, device, args, train):
     model.train(train)
     totals = {"masked_loss": 0.0, "full_loss": 0.0}
@@ -52,13 +70,14 @@ def run_epoch(model, loader, opt, device, args, train):
     for batch_idx, batch in enumerate(loader, start=1):
         x = batch["features"].to(device)
         with torch.set_grad_enabled(train):
+            x_in = corrupt_features(x, args, train)
             out = model(
-                x,
+                x_in,
                 temporal_mask_ratio=args.temporal_mask_ratio if train else args.val_temporal_mask_ratio,
                 sensor_mask_ratio=args.sensor_mask_ratio if train else args.val_sensor_mask_ratio,
             )
             masked_loss, full_loss = masked_reconstruction_loss(out["pred"], x, out["mask"], args.sensor_count)
-            loss = masked_loss
+            loss = masked_loss + float(args.full_recon_weight) * full_loss
         if train:
             opt.zero_grad(set_to_none=True)
             loss.backward()
@@ -101,6 +120,10 @@ def main():
     parser.add_argument("--sensor_mask_ratio", type=float, default=0.25)
     parser.add_argument("--val_temporal_mask_ratio", type=float, default=0.5)
     parser.add_argument("--val_sensor_mask_ratio", type=float, default=0.25)
+    parser.add_argument("--full_recon_weight", type=float, default=0.0)
+    parser.add_argument("--input_noise_std", type=float, default=0.0)
+    parser.add_argument("--feature_dropout_prob", type=float, default=0.0)
+    parser.add_argument("--sensor_dropout_prob", type=float, default=0.0)
     parser.add_argument("--seed", type=int, default=1234)
     parser.add_argument("--progress_every", type=int, default=25)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")

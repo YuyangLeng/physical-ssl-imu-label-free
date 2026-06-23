@@ -10,7 +10,7 @@ train:
   use_pose_label: false
 
 physics:
-  objective_mode: raw_plus_latent
+  objective_mode: latent
 
 placement:
   mode: known

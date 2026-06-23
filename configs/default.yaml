@@ -42,14 +42,14 @@ model:
   skeleton_beta_max_scale: 0.10
 
 uncertainty:
-  enabled: true
+  enabled: false
   eval_samples: 0
   train_samples: 0
   tau_gumbel: 1.0
   tau_energy: 0.3
 
 physics:
-  objective_mode: raw_plus_latent
+  objective_mode: latent
   use_sensor_relative_motion: true
   use_frequency_spatial_constraint: true
   use_multiview_tree: false
@@ -76,8 +76,8 @@ placement:
     Pelvis: [0, 1, 2]
 
 loss:
-  w_latent: 0.1
-  latent_recon_acc_source: input
+  w_latent: 10.0
+  latent_recon_acc_source: decoder
   w_orientation: 10.0
   w_acc: 0.01
   acc_zero_epochs: 0

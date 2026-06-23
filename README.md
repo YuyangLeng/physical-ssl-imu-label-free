@@ -90,6 +90,33 @@ outputs/sparse_reasoning_table.csv
 outputs/placement_mode_table.csv
 ```
 
+## IMUProj Pretraining
+
+Train IMUProj from scratch:
+
+```bash
+DATASET_DIR=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
+OUT_DIR=outputs/pretrain/imuproj_dip_sparse6_1024w \
+bash scripts/pretrain_imuproj.sh
+```
+
+This writes:
+
+```text
+outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt
+```
+
+## Physical Adapter Training
+
+Train with frozen IMUProj and latent-space reconstruction:
+
+```bash
+python -m src.train \
+  --config configs/mocap_dip.yaml \
+  --override paths.dataset_dir=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
+  --override paths.imu_proj_ckpt=outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt
+```
+
 ## Main Training
 
 ```bash

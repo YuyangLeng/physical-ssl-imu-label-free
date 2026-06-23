@@ -28,7 +28,7 @@ GT pose may be loaded by the dataset for evaluation metrics and visualization, b
 The hybrid encoder is trained in two stages:
 
 1. `scripts/pretrain_imuproj.sh` trains the IMU projector with masked/denoising reconstruction.
-2. `src.train` loads the projector checkpoint, freezes it by default, and trains the physical adapter with raw-space and latent-space reconstruction terms.
+2. `src.train` loads the projector checkpoint, freezes it by default, and trains the physical adapter with latent-space reconstruction.
 
 The same pipeline can use downloaded pretrained weights through:
 
@@ -61,9 +61,9 @@ Unknown placement uses `placement.candidate_joints`, where each configured senso
 placement:
   mode: unknown
   candidate_joints:
-    L_LowArm: [18, 20, 16]
-    R_LowArm: [19, 21, 17]
-    Pelvis: [0, 1, 2]
+    sensor0: [left_wrist, right_wrist, pelvis]
+    sensor1: [left_wrist, right_wrist]
+    sensor2: [pelvis, left_hip, right_hip]
 ```
 
 The backend converts these lists into masked placement logits, so sensors can have different candidate counts.
