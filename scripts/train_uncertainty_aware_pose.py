@@ -2441,7 +2441,7 @@ def save_prediction_sample_outputs(out_dir, model, loader, device, c_s, seq_c_s_
 def main():
     parser = argparse.ArgumentParser(description="Uncertainty-aware distributional pose training.")
     parser.add_argument("--dataset_dir", default="/workspace/datasets/dip_totalcapture_smpl/TotalCapture_Real_60FPS")
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.pt")
+    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
     parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
     parser.add_argument("--window_len", type=int, default=1024)
     parser.add_argument("--stride", type=int, default=512)

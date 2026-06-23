@@ -12,5 +12,9 @@ runs/
 *.pt
 *.pth
 *.ckpt
+!pretrained/
+!pretrained/*.csv
+!pretrained/*.json
+!pretrained/*.md
 
 PRIVATE_*.md

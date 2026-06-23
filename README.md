@@ -21,18 +21,26 @@ Install the CUDA-enabled PyTorch build that matches your server if the default w
 
 ## Data Preparation
 
-Prepare a converted DIP-IMU sparse-sensor cache:
+Convert raw DIP-IMU files:
 
 ```bash
-DATA_ROOT=/path/to/dip_imu \
-OUT_DIR=/path/to/converted_sparse6_belly_pelvis \
+RAW_DIR=/workspace/datasets/dip_imu/DIP_IMU \
+OUT_DIR=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
 bash scripts/prepare_dip.sh
 ```
 
-The default config reads:
+The default dataset path is:
 
 ```text
 /workspace/datasets/dip_imu/converted_sparse6_belly_pelvis
+```
+
+The repository includes frozen calibration and regularization constants under `pretrained/`:
+
+```text
+pretrained/dip_sparse6_c_s.json
+pretrained/joint_angle_limits.csv
+pretrained/combo_prior_stats.csv
 ```
 
 Override paths from the command line:
@@ -40,7 +48,10 @@ Override paths from the command line:
 ```bash
 python -m src.train \
   --config configs/mocap_dip.yaml \
-  --override paths.dataset_dir="${DATASET_DIR}"
+  --override paths.dataset_dir="${DATASET_DIR}" \
+  --override paths.c_s_pt=pretrained/dip_sparse6_c_s.json \
+  --override paths.joint_limits_csv=pretrained/joint_angle_limits.csv \
+  --override paths.combo_prior_pt=pretrained/combo_prior_stats.csv
 ```
 
 ## Pretrained Weights
@@ -72,6 +83,8 @@ python -m src.train \
 Run the full command sequence:
 
 ```bash
+RAW_DIR=/workspace/datasets/dip_imu/DIP_IMU \
+DATASET_DIR=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
 bash scripts/run_story.sh
 ```
 
@@ -114,31 +127,32 @@ Train with frozen IMUProj and latent-space reconstruction:
 python -m src.train \
   --config configs/mocap_dip.yaml \
   --override paths.dataset_dir=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
-  --override paths.imu_proj_ckpt=outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt
+  --override paths.imu_proj_ckpt=outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt \
+  --override paths.c_s_pt=pretrained/dip_sparse6_c_s.json \
+  --override paths.joint_limits_csv=pretrained/joint_angle_limits.csv \
+  --override paths.combo_prior_pt=pretrained/combo_prior_stats.csv
 ```
 
 ## Main Training
 
 ```bash
-python -m src.train \
-  --config configs/mocap_dip.yaml \
-  --experiment main_mocap \
-  --variant full \
-  --sensor_set six \
-  --placement_mode known \
-  --seed 0
+DATASET_DIR=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
+IMU_PROJ_CKPT=outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt \
+C_S_PT=pretrained/dip_sparse6_c_s.json \
+JOINT_LIMITS_CSV=pretrained/joint_angle_limits.csv \
+COMBO_PRIOR_PT=pretrained/combo_prior_stats.csv \
+bash scripts/train_mocap_main.sh
 ```
 
 Evaluate the same run:
 
 ```bash
-python -m src.evaluate \
-  --config configs/mocap_dip.yaml \
-  --experiment main_mocap \
-  --variant full \
-  --sensor_set six \
-  --placement_mode known \
-  --seed 0
+DATASET_DIR=/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis \
+IMU_PROJ_CKPT=outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt \
+C_S_PT=pretrained/dip_sparse6_c_s.json \
+JOINT_LIMITS_CSV=pretrained/joint_angle_limits.csv \
+COMBO_PRIOR_PT=pretrained/combo_prior_stats.csv \
+bash scripts/eval_mocap_main.sh
 ```
 
 Outputs are written to:

@@ -65,6 +65,53 @@ from scripts.train_ttc_uncertainty_full_dataset import (  # noqa: E402
 )
 
 
+def load_combo_prior_stats(path):
+    path = Path(path)
+    if path.suffix.lower() == ".csv":
+        rows_by_group = {}
+        import csv
+
+        with path.open(newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                group_name = row["group"]
+                group = rows_by_group.setdefault(
+                    group_name,
+                    {
+                        "joint_ids": [int(value) for value in row["joint_ids"].split()],
+                        "joint_names": row["joint_names"].split("|"),
+                        "dim": int(row["dim"]),
+                        "count": int(row["count"]),
+                        "mean": [],
+                        "precision_rows": {},
+                    },
+                )
+                if row["stat"] == "mean":
+                    group["mean"].append(float(row["value"]))
+                elif row["stat"] == "precision":
+                    r = int(row["row"])
+                    c = int(row["col"])
+                    group["precision_rows"].setdefault(r, {})[c] = float(row["value"])
+        stats = {"group_names": list(rows_by_group.keys()), "groups": {}, "source_role": "external", "source_name": "frozen_csv"}
+        for group_name, group in rows_by_group.items():
+            dim = group["dim"]
+            precision = [
+                [group["precision_rows"].get(r, {}).get(c, 0.0) for c in range(dim)]
+                for r in range(dim)
+            ]
+            stats["groups"][group_name] = {
+                "joint_ids": group["joint_ids"],
+                "joint_names": group["joint_names"],
+                "dim": dim,
+                "count": group["count"],
+                "mean": group["mean"],
+                "precision": precision,
+            }
+        return stats
+    if path.suffix.lower() == ".json":
+        return json.loads(path.read_text(encoding="utf-8"))
+    return torch.load(path, map_location="cpu")
+
+
 def skeleton_beta_basis(device, dtype):
     """Group-wise bone-length basis for the fixed 24-joint skeleton.
 
@@ -699,8 +746,9 @@ def main():
     parser = argparse.ArgumentParser(description="Train PhyAdapter with the Auto-Adaptive Physics Decoder.")
     parser.add_argument("--dataset_dir", default="/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis")
     parser.add_argument("--imu_proj_ckpt", required=True)
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.pt")
+    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
     parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
+    parser.add_argument("--combo_prior_pt", default="pretrained/combo_prior_stats.csv")
     parser.add_argument("--out_dir", default="outputs/main_mocap/dip/full/six/known/seed_0")
     parser.add_argument("--window_len", type=int, default=1024)
     parser.add_argument("--stride", type=int, default=512)
@@ -879,8 +927,14 @@ def main():
     center, scale = center_and_scale(lower, upper, cfg.center_mode, cfg.range_scale)
 
     group_names = parse_combo_prior_groups(args.combo_prior_groups)
-    combo_fit_names = train_names if args.combo_prior_fit_split == "train" else [seq.name for seq in sequences]
-    combo_stats = fit_combo_prior_stats(sequences, combo_fit_names, group_names, reg=args.combo_prior_reg)
+    if args.combo_prior_pt:
+        combo_path = Path(args.combo_prior_pt)
+        if not combo_path.exists():
+            raise FileNotFoundError(f"Frozen combo prior file not found: {combo_path}")
+        combo_stats = load_combo_prior_stats(combo_path)
+    else:
+        combo_fit_names = train_names if args.combo_prior_fit_split == "train" else [seq.name for seq in sequences]
+        combo_stats = fit_combo_prior_stats(sequences, combo_fit_names, group_names, reg=args.combo_prior_reg)
     combo_prior = ComboPosePrior(combo_stats).to(device)
     torch.save(combo_stats, out_dir / "combo_prior_stats.pt")
 

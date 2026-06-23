@@ -167,6 +167,9 @@ def build_backend_command(config: dict, out_dir: Path, allow_unsupported: bool =
         "--progress_every",
         str(train.get("progress_every", 25)),
     ]
+    combo_prior_pt = paths.get("combo_prior_pt")
+    if combo_prior_pt:
+        cmd += ["--combo_prior_pt", str(combo_prior_pt)]
     if candidate_scope == "custom":
         if not candidate_spec:
             raise ValueError("placement.candidate_joints is required when sensor_object_candidate_scope=custom.")

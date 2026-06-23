@@ -66,6 +66,12 @@ def load_dip_sequence(path, start, frames, device):
 
 
 def load_fixed_c_s(path, device):
+    path = Path(path)
+    if path.suffix.lower() == ".json":
+        obj = json.loads(path.read_text(encoding="utf-8"))
+        if "c_s" in obj:
+            return torch.as_tensor(obj["c_s"], device=device, dtype=torch.float32)
+        raise KeyError(f"Could not find key 'c_s' in {path}")
     obj = torch.load(path, map_location=device)
     if isinstance(obj, dict) and "c_s" in obj:
         return obj["c_s"].to(device=device, dtype=torch.float32)
@@ -573,7 +579,7 @@ def run_experiment(exp, args, tensors, base_lower, base_upper, hinge_lower, hing
 def main():
     parser = argparse.ArgumentParser(description="Paper-constraint orientation-only ambiguity experiments.")
     parser.add_argument("--dip_pkl", default="/workspace/datasets/dip_totalcapture_smpl/TotalCapture_Real_60FPS/s1_walking2.pkl")
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.pt")
+    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
     parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
     parser.add_argument("--start", type=int, default=0)
     parser.add_argument("--frames", type=int, default=2048)

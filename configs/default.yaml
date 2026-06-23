@@ -12,8 +12,9 @@ paths:
   pretrained_weights_url: ""
   pretrained_weights_dir: pretrained
   imu_proj_ckpt: pretrained/imu_proj_best.pt
-  c_s_pt: pretrained/dip_sparse6_c_s.pt
+  c_s_pt: pretrained/dip_sparse6_c_s.json
   joint_limits_csv: pretrained/joint_angle_limits.csv
+  combo_prior_pt: pretrained/combo_prior_stats.csv
   output_root: outputs
 
 train:

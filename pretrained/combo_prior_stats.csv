@@ -1,0 +1,1033 @@
+group,stat,row,col,value,joint_ids,joint_names,dim,count
+right_upper,mean,0,"",-0.005920348688960075,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,1,"",0.1314494013786316,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,2,"",0.31943479180336,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,3,"",0.02422597073018551,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,4,"",0.24360300600528717,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,5,"",0.7194049954414368,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,6,"",-0.032748833298683167,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,7,"",0.6645563840866089,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,8,"",-0.22317810356616974,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,9,"",-0.11854179948568344,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,10,"",0.10533209145069122,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,11,"",0.03869134560227394,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,12,"",0.10881132632493973,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,13,"",-0.06598567962646484,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,mean,14,"",-0.7562199831008911,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,0,202.9073944091797,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,1,-28.17865562438965,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,2,-43.768028259277344,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,3,35.5467414855957,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,4,34.12841796875,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,5,-19.165529251098633,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,6,-29.76186752319336,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,7,3.7773923873901367,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,8,-6.241415500640869,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,9,19.385663986206055,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,10,-5.378625392913818,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,11,3.6629674434661865,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,12,4.899048289437602e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,13,-6.722922457451375e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,0,14,-6.286610988726071e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,0,-28.17865562438965,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,1,54.89225769042969,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,2,-1.8090671300888062,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,3,18.34648895263672,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,4,-27.941631317138672,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,5,1.4973900318145752,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,6,-4.084866523742676,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,7,-1.4045213460922241,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,8,-5.2406392097473145,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,9,3.76552677154541,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,10,-3.392519235610962,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,11,6.101214408874512,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,12,-7.234704372041656e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,13,-6.657465513116093e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,1,14,-1.9927367048144795e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,0,-43.768028259277344,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,1,-1.8090671300888062,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,2,68.95061492919922,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,3,-48.484405517578125,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,4,-13.784927368164062,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,5,-14.955096244812012,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,6,32.41337203979492,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,7,-3.135004758834839,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,8,-7.232507228851318,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,9,-21.136808395385742,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,10,-0.9835376739501953,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,11,-2.5332374572753906,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,12,1.0069970031445497e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,13,9.43596654805201e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,2,14,-1.2100970399331334e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,0,35.5467414855957,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,1,18.34648895263672,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,2,-48.484405517578125,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,3,146.9349822998047,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,4,24.45953369140625,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,5,-35.669254302978516,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,6,-48.81432342529297,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,7,-6.614930629730225,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,8,-29.922256469726562,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,9,15.279248237609863,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,10,9.0949125289917,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,11,6.745874404907227,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,12,1.1542520682739782e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,13,-1.5384632586976088e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,3,14,-1.3811472798774815e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,0,34.12841796875,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,1,-27.941631317138672,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,2,-13.784927368164062,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,3,24.45953369140625,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,4,46.105037689208984,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,5,-8.716069221496582,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,6,-9.708099365234375,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,7,-1.6631585359573364,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,8,-2.0400798320770264,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,9,3.5842835903167725,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,10,7.424156665802002,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,11,4.343771934509277,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,12,5.513475960505776e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,13,-5.068769839619569e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,4,14,-2.47074995012031e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,0,-19.165529251098633,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,1,1.4973900318145752,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,2,-14.955096244812012,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,3,-35.669254302978516,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,4,-8.716069221496582,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,5,42.68013000488281,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,6,-10.667160034179688,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,7,7.2655839920043945,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,8,24.304285049438477,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,9,15.89855670928955,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,10,1.696883201599121,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,11,-0.14282537996768951,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,12,-1.179265669490337e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,13,4.815123993973103e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,5,14,2.0687486446124836e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,0,-29.76186752319336,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,1,-4.084866523742676,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,2,32.41337203979492,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,3,-48.81432342529297,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,4,-9.708099365234375,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,5,-10.667160034179688,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,6,67.24211120605469,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,7,-11.79052734375,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,8,-24.422935485839844,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,9,-38.22355270385742,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,10,-7.450835704803467,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,11,-10.95370864868164,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,12,2.148925026639048e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,13,-4.1033712885885087e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,6,14,-5.804484063537396e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,0,3.7773923873901367,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,1,-1.4045213460922241,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,2,-3.135004758834839,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,3,-6.614930629730225,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,4,-1.6631585359573364,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,5,7.2655839920043945,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,6,-11.79052734375,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,7,10.880170822143555,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,8,17.994884490966797,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,9,9.799115180969238,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,10,-7.165786266326904,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,11,2.5553348064422607,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,12,8.515621340672228e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,13,6.728492546112519e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,7,14,2.1149364811540172e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,0,-6.241415500640869,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,1,-5.2406392097473145,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,2,-7.232507228851318,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,3,-29.922256469726562,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,4,-2.0400798320770264,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,5,24.304285049438477,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,6,-24.422935485839844,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,7,17.994884490966797,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,8,70.41294860839844,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,9,22.238683700561523,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,10,-3.2558188438415527,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,11,2.8374075889587402,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,12,3.7101184212524896e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,13,1.5158425729910885e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,8,14,1.133764002819726e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,0,19.385663986206055,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,1,3.76552677154541,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,2,-21.136808395385742,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,3,15.279248237609863,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,4,3.5842835903167725,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,5,15.89855670928955,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,6,-38.22355270385742,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,7,9.799115180969238,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,8,22.238683700561523,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,9,32.67161178588867,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,10,6.303994178771973,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,11,7.9025139808654785,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,12,-3.476248423232159e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,13,5.103866548145097e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,9,14,7.502060604680505e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,0,-5.378625392913818,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,1,-3.392519235610962,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,2,-0.9835376739501953,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,3,9.0949125289917,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,4,7.424156665802002,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,5,1.696883201599121,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,6,-7.450835704803467,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,7,-7.165786266326904,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,8,-3.2558188438415527,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,9,6.303994178771973,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,10,64.59166717529297,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,11,11.026383399963379,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,12,2.2412479587074347e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,13,-6.131302198808877e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,10,14,5.807541947344674e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,0,3.6629674434661865,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,1,6.101214408874512,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,2,-2.5332374572753906,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,3,6.745874404907227,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,4,4.343771934509277,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,5,-0.14282537996768951,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,6,-10.95370864868164,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,7,2.5553348064422607,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,8,2.8374075889587402,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,9,7.9025139808654785,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,10,11.026383399963379,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,11,20.464330673217773,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,12,5.008092126223239e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,13,1.986738410505312e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,11,14,-1.407587696573842e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,0,4.899048289437602e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,1,-7.234704372041656e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,2,1.0069970031445497e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,3,1.1542520682739782e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,4,5.513475960505776e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,5,-1.179265669490337e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,6,2.148925026639048e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,7,8.515621340672228e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,8,3.7101184212524896e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,9,-3.476248423232159e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,10,2.2412479587074347e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,11,5.008092126223239e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,12,1000.0,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,13,-1.2864220973185514e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,12,14,-2.172624025131853e-10,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,0,-6.722922457451375e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,1,-6.657465513116093e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,2,9.43596654805201e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,3,-1.5384632586976088e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,4,-5.068769839619569e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,5,4.815123993973103e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,6,-4.1033712885885087e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,7,6.728492546112519e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,8,1.5158425729910885e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,9,5.103866548145097e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,10,-6.131302198808877e-14,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,11,1.986738410505312e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,12,-1.2864220973185514e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,13,1000.0,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,13,14,4.002202041997194e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,0,-6.286610988726071e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,1,-1.9927367048144795e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,2,-1.2100970399331334e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,3,-1.3811472798774815e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,4,-2.47074995012031e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,5,2.0687486446124836e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,6,-5.804484063537396e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,7,2.1149364811540172e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,8,1.133764002819726e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,9,7.502060604680505e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,10,5.807541947344674e-13,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,11,-1.407587696573842e-12,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,12,-2.172624025131853e-10,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,13,4.002202041997194e-11,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+right_upper,precision,14,14,1000.0,14 17 19 21 23,right_collar|right_shoulder|right_elbow|right_wrist|right_hand,15,79538
+left_upper,mean,0,"",-0.0035499483346939087,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,1,"",-0.08337002247571945,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,2,"",-0.33274045586586,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,3,"",0.06504229456186295,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,4,"",-0.26527464389801025,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,5,"",-0.7593479156494141,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,6,"",0.11221179366111755,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,7,"",-0.71140056848526,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,8,"",0.22466115653514862,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,9,"",-0.04412643983960152,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,10,"",-0.15522471070289612,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,11,"",0.032791584730148315,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,12,"",0.11167871206998825,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,13,"",0.042892176657915115,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,mean,14,"",-0.41644182801246643,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,0,224.69454956054688,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,1,-6.137095928192139,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,2,39.2639274597168,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,3,13.85837459564209,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,4,-15.84135913848877,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,5,20.456989288330078,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,6,-14.19025993347168,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,7,2.697948694229126,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,8,8.144781112670898,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,9,11.351333618164062,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,10,13.880491256713867,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,11,1.9459835290908813,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,12,-9.680837945516552e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,13,-2.1931787711881173e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,0,14,1.971993315169618e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,0,-6.137095928192139,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,1,53.02772903442383,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,2,-8.116795539855957,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,3,-1.2461533546447754,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,4,-25.466506958007812,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,5,7.14497184753418,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,6,2.8296289443969727,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,7,3.3376271724700928,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,8,1.8432743549346924,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,9,-1.1398242712020874,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,10,-3.618774175643921,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,11,11.20265007019043,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,12,3.8428117567386455e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,13,-1.1076135532838913e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,1,14,-4.0005403503795556e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,0,39.2639274597168,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,1,-8.116795539855957,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,2,71.78486633300781,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,3,34.12434768676758,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,4,5.770338535308838,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,5,-19.313617706298828,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,6,-13.181083679199219,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,7,1.3324830532073975,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,8,-3.7729575634002686,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,9,9.419377326965332,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,10,9.505289077758789,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,11,0.7682934403419495,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,12,-8.438581864528283e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,13,7.158370033885642e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,2,14,1.3505061652319128e-11,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,0,13.85837459564209,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,1,-1.2461533546447754,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,2,34.12434768676758,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,3,126.24903869628906,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,4,-18.44685173034668,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,5,34.42831802368164,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,6,-16.43887710571289,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,7,18.884981155395508,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,8,44.44119644165039,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,9,-7.6906046867370605,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,10,10.651212692260742,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,11,-3.407536268234253,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,12,-1.2027370202213894e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,13,-5.465935321545545e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,3,14,1.6196647972463452e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,0,-15.84135913848877,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,1,-25.466506958007812,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,2,5.770338535308838,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,3,-18.44685173034668,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,4,36.77458953857422,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,5,-16.96141815185547,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,6,-1.082476258277893,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,7,-7.773734092712402,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,8,-6.872706413269043,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,9,2.4220027923583984,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,10,2.347651720046997,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,11,-1.3453342914581299,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,12,-7.013183987337351e-16,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,13,2.5592329362493504e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,4,14,4.912581626215218e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,0,20.456989288330078,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,1,7.14497184753418,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,2,-19.313617706298828,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,3,34.42831802368164,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,4,-16.96141815185547,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,5,43.00719451904297,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,6,9.545929908752441,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,7,8.569890022277832,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,8,25.367637634277344,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,9,-13.647390365600586,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,10,8.361153602600098,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,11,-0.6776026487350464,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,12,-4.494167353801676e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,13,-8.885796287140535e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,5,14,-8.166795364972224e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,0,-14.19025993347168,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,1,2.8296289443969727,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,2,-13.181083679199219,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,3,-16.43887710571289,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,4,-1.082476258277893,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,5,9.545929908752441,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,6,34.409610748291016,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,7,5.603312969207764,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,8,13.030985832214355,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,9,-15.702107429504395,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,10,-2.4166808128356934,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,11,3.2067410945892334,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,12,4.7155205087912044e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,13,-1.4947355961476838e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,6,14,-2.6035202639607125e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,0,2.697948694229126,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,1,3.3376271724700928,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,2,1.3324830532073975,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,3,18.884981155395508,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,4,-7.773734092712402,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,5,8.569890022277832,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,6,5.603312969207764,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,7,12.81321907043457,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,8,23.748519897460938,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,9,-6.658170223236084,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,10,-4.564120292663574,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,11,2.0994975566864014,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,12,1.011801777209059e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,13,-9.98047537626931e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,7,14,-9.084241063377074e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,0,8.144781112670898,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,1,1.8432743549346924,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,2,-3.7729575634002686,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,3,44.44119644165039,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,4,-6.872706413269043,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,5,25.367637634277344,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,6,13.030985832214355,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,7,23.748519897460938,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,8,82.08929443359375,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,9,-20.490034103393555,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,10,6.295238494873047,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,11,-3.021075963973999,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,12,-4.789215356758303e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,13,-6.698221079355637e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,8,14,-3.49197797414047e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,0,11.351333618164062,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,1,-1.1398242712020874,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,2,9.419377326965332,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,3,-7.6906046867370605,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,4,2.4220027923583984,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,5,-13.647390365600586,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,6,-15.702107429504395,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,7,-6.658170223236084,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,8,-20.490034103393555,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,9,19.193679809570312,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,10,-8.091862678527832,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,11,-1.511788249015808,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,12,1.8125029201034731e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,13,2.682711366421009e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,9,14,2.4723899143264116e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,0,13.880491256713867,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,1,-3.618774175643921,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,2,9.505289077758789,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,3,10.651212692260742,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,4,2.347651720046997,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,5,8.361153602600098,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,6,-2.4166808128356934,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,7,-4.564120292663574,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,8,6.295238494873047,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,9,-8.091862678527832,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,10,59.12791061401367,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,11,-3.292076826095581,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,12,-8.536685898105634e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,13,-2.0724645144552106e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,10,14,3.013858910702605e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,0,1.9459835290908813,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,1,11.20265007019043,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,2,0.7682934403419495,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,3,-3.407536268234253,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,4,-1.3453342914581299,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,5,-0.6776026487350464,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,6,3.2067410945892334,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,7,2.0994975566864014,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,8,-3.021075963973999,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,9,-1.511788249015808,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,10,-3.292076826095581,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,11,17.587209701538086,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,12,1.9118006602727305e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,13,9.902195301789499e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,11,14,9.240838075210561e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,0,-9.680837945516552e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,1,3.8428117567386455e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,2,-8.438581864528283e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,3,-1.2027370202213894e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,4,-7.013183987337351e-16,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,5,-4.494167353801676e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,6,4.7155205087912044e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,7,1.011801777209059e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,8,-4.789215356758303e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,9,1.8125029201034731e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,10,-8.536685898105634e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,11,1.9118006602727305e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,12,1000.0,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,13,-1.4293579340962648e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,12,14,-9.147890778216095e-11,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,0,-2.1931787711881173e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,1,-1.1076135532838913e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,2,7.158370033885642e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,3,-5.465935321545545e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,4,2.5592329362493504e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,5,-8.885796287140535e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,6,-1.4947355961476838e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,7,-9.98047537626931e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,8,-6.698221079355637e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,9,2.682711366421009e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,10,-2.0724645144552106e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,11,9.902195301789499e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,12,-1.4293579340962648e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,13,1000.0,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,13,14,-1.2578349473102435e-10,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,0,1.971993315169618e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,1,-4.0005403503795556e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,2,1.3505061652319128e-11,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,3,1.6196647972463452e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,4,4.912581626215218e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,5,-8.166795364972224e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,6,-2.6035202639607125e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,7,-9.084241063377074e-13,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,8,-3.49197797414047e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,9,2.4723899143264116e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,10,3.013858910702605e-12,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,11,9.240838075210561e-14,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,12,-9.147890778216095e-11,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,13,-1.2578349473102435e-10,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+left_upper,precision,14,14,1000.0,13 16 18 20 22,left_collar|left_shoulder|left_elbow|left_wrist|left_hand,15,79538
+right_lower,mean,0,"",-0.13462629914283752,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,1,"",-0.05282403528690338,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,2,"",-0.10210384428501129,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,3,"",0.32930639386177063,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,4,"",0.011611532419919968,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,5,"",0.04946034029126167,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,6,"",-0.1045122817158699,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,7,"",-0.07850943505764008,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,8,"",0.08312526345252991,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,9,"",0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,10,"",0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,mean,11,"",0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,0,26.227598190307617,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,1,39.38269805908203,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,2,-12.425562858581543,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,3,5.703943252563477,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,4,-19.449914932250977,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,5,30.46246337890625,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,6,-2.772961139678955,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,7,-4.0160393714904785,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,8,0.9318011403083801,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,0,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,0,39.38269805908203,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,1,232.42825317382812,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,2,-72.37866973876953,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,3,-5.436959743499756,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,4,-60.11958312988281,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,5,67.70562744140625,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,6,-8.365602493286133,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,7,-24.247438430786133,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,8,2.14078426361084,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,1,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,0,-12.425562858581543,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,1,-72.37866973876953,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,2,85.45551300048828,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,3,11.33851432800293,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,4,13.946662902832031,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,5,-22.15475845336914,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,6,2.3447654247283936,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,7,5.924020290374756,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,8,35.00320816040039,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,2,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,0,5.703943252563477,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,1,-5.436959743499756,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,2,11.33851432800293,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,3,9.357409477233887,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,4,-1.4665138721466064,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,5,-11.989910125732422,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,6,-0.40584906935691833,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,7,-1.3834325075149536,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,8,6.744664192199707,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,3,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,0,-19.449914932250977,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,1,-60.11958312988281,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,2,13.946662902832031,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,3,-1.4665138721466064,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,4,65.82099914550781,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,5,0.789301872253418,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,6,5.840901851654053,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,7,-4.997549057006836,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,8,-8.458603858947754,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,4,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,0,30.46246337890625,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,1,67.70562744140625,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,2,-22.15475845336914,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,3,-11.989910125732422,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,4,0.789301872253418,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,5,267.6040954589844,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,6,2.7173051834106445,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,7,-30.68362808227539,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,8,9.047562599182129,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,5,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,0,-2.772961139678955,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,1,-8.365602493286133,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,2,2.3447654247283936,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,3,-0.40584906935691833,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,4,5.840901851654053,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,5,2.7173051834106445,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,6,29.40007209777832,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,7,6.762796878814697,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,8,-39.72941207885742,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,6,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,0,-4.0160393714904785,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,1,-24.247438430786133,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,2,5.924020290374756,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,3,-1.3834325075149536,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,4,-4.997549057006836,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,5,-30.68362808227539,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,6,6.762796878814697,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,7,85.2012710571289,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,8,-48.31622314453125,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,7,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,0,0.9318011403083801,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,1,2.14078426361084,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,2,35.00320816040039,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,3,6.744664192199707,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,4,-8.458603858947754,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,5,9.047562599182129,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,6,-39.72941207885742,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,7,-48.31622314453125,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,8,243.8372039794922,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,8,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,0,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,1,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,2,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,3,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,4,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,5,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,6,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,7,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,8,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,9,1000.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,9,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,0,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,1,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,2,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,3,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,4,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,5,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,6,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,7,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,8,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,10,1000.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,10,11,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,0,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,1,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,2,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,3,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,4,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,5,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,6,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,7,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,8,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,9,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,10,0.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+right_lower,precision,11,11,1000.0,2 5 8 11,right_hip|right_knee|right_ankle|right_foot,12,79538
+left_lower,mean,0,"",-0.09984202682971954,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,1,"",0.03143659979104996,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,2,"",0.10944096744060516,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,3,"",0.25594478845596313,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,4,"",-0.09574595838785172,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,5,"",-0.08889146894216537,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,6,"",-0.16862048208713531,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,7,"",0.145891010761261,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,8,"",0.019942307844758034,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,9,"",0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,10,"",0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,mean,11,"",0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,0,30.61660385131836,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,1,-42.20330047607422,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,2,23.014249801635742,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,3,6.518464088439941,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,4,19.868913650512695,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,5,-12.597235679626465,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,6,5.738054275512695,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,7,-12.181229591369629,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,8,17.83962059020996,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,0,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,0,-42.20330047607422,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,1,213.4041290283203,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,2,-66.27153015136719,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,3,6.431297779083252,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,4,-49.904441833496094,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,5,36.46283721923828,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,6,12.9317045211792,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,7,2.3434183597564697,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,8,21.892934799194336,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,1,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,0,23.014249801635742,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,1,-66.27153015136719,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,2,84.20463562011719,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,3,-3.378336191177368,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,4,9.393136978149414,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,5,-7.598534107208252,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,6,8.991363525390625,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,7,-2.4826080799102783,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,8,32.73569107055664,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,2,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,0,6.518464088439941,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,1,6.431297779083252,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,2,-3.378336191177368,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,3,13.924522399902344,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,4,-0.0959462895989418,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,5,27.063833236694336,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,6,11.121817588806152,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,7,-5.368508815765381,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,8,10.208396911621094,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,3,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,0,19.868913650512695,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,1,-49.904441833496094,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,2,9.393136978149414,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,3,-0.0959462895989418,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,4,53.633155822753906,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,5,-1.4647501707077026,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,6,-10.915687561035156,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,7,-17.922378540039062,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,8,-7.530998229980469,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,4,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,0,-12.597235679626465,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,1,36.46283721923828,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,2,-7.598534107208252,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,3,27.063833236694336,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,4,-1.4647501707077026,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,5,219.854248046875,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,6,-3.4996371269226074,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,7,-46.286155700683594,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,8,16.07488441467285,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,5,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,0,5.738054275512695,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,1,12.9317045211792,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,2,8.991363525390625,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,3,11.121817588806152,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,4,-10.915687561035156,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,5,-3.4996371269226074,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,6,56.702857971191406,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,7,-1.2393560409545898,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,8,62.46188735961914,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,6,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,0,-12.181229591369629,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,1,2.3434183597564697,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,2,-2.4826080799102783,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,3,-5.368508815765381,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,4,-17.922378540039062,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,5,-46.286155700683594,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,6,-1.2393560409545898,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,7,114.2049331665039,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,8,-54.822322845458984,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,7,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,0,17.83962059020996,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,1,21.892934799194336,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,2,32.73569107055664,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,3,10.208396911621094,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,4,-7.530998229980469,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,5,16.07488441467285,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,6,62.46188735961914,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,7,-54.822322845458984,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,8,222.96087646484375,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,8,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,0,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,1,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,2,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,3,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,4,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,5,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,6,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,7,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,8,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,9,1000.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,9,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,0,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,1,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,2,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,3,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,4,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,5,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,6,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,7,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,8,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,10,1000.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,10,11,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,0,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,1,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,2,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,3,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,4,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,5,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,6,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,7,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,8,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,9,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,10,0.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+left_lower,precision,11,11,1000.0,1 4 7 10,left_hip|left_knee|left_ankle|left_foot,12,79538
+spine,mean,0,"",0.19003239274024963,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,1,"",0.019771238788962364,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,2,"",-0.010749614797532558,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,3,"",0.05362214148044586,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,4,"",-0.04759129136800766,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,5,"",0.028598636388778687,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,6,"",-0.009986530058085918,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,7,"",0.0009005479514598846,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,8,"",0.005143757443875074,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,9,"",0.011754963546991348,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,10,"",-0.011578941717743874,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,11,"",0.0011680929455906153,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,12,"",0.04981208220124245,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,13,"",-0.04755287617444992,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,mean,14,"",0.040201522409915924,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,0,25.7010498046875,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,1,5.638571262359619,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,2,-9.849045753479004,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,3,7.795783042907715,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,4,-23.379405975341797,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,5,7.475222587585449,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,6,0.3742167353630066,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,7,5.89516544342041,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,8,-16.78761863708496,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,9,1.0383366346359253,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,10,-8.287798881530762,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,11,16.102025985717773,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,12,-0.3874882459640503,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,13,10.03441333770752,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,0,14,-17.356679916381836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,0,5.638571262359619,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,1,230.3535919189453,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,2,47.649261474609375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,3,6.981546878814697,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,4,8.795478820800781,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,5,44.91088104248047,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,6,8.7403564453125,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,7,-165.48516845703125,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,8,-1.4261401891708374,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,9,-0.05328700691461563,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,10,-6.496747970581055,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,11,-25.476816177368164,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,12,4.6633734703063965,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,13,12.610539436340332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,1,14,8.726994514465332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,0,-9.849045753479004,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,1,47.649261474609375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,2,227.5279541015625,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,3,7.3094682693481445,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,4,-0.5682402849197388,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,5,-39.16201400756836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,6,-8.317266464233398,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,7,-51.035457611083984,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,8,-3.788226366043091,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,9,3.5193889141082764,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,10,37.76626968383789,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,11,1.6309572458267212,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,12,14.573993682861328,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,13,-22.965730667114258,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,2,14,70.36475372314453,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,0,7.795783042907715,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,1,6.981546878814697,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,2,7.3094682693481445,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,3,100.18161010742188,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,4,8.467717170715332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,5,-8.964232444763184,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,6,69.5843734741211,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,7,-28.41013526916504,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,8,21.261491775512695,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,9,-17.998138427734375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,10,-2.517686605453491,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,11,13.377275466918945,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,12,-2.5564935207366943,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,13,11.233186721801758,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,3,14,4.412123680114746,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,0,-23.379405975341797,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,1,8.795478820800781,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,2,-0.5682402849197388,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,3,8.467717170715332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,4,343.0408935546875,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,5,69.00798797607422,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,6,-16.094614028930664,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,7,-156.64866638183594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,8,8.79701042175293,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,9,7.208745002746582,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,10,12.334684371948242,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,11,-64.16859436035156,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,12,-2.134810447692871,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,13,3.5604000091552734,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,4,14,54.9276008605957,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,0,7.475222587585449,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,1,44.91088104248047,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,2,-39.16201400756836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,3,-8.964232444763184,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,4,69.00798797607422,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,5,345.13031005859375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,6,49.697601318359375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,7,34.55179214477539,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,8,-166.48829650878906,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,9,-19.170604705810547,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,10,-8.339591979980469,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,11,-46.92319869995117,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,12,-7.084166049957275,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,13,33.551292419433594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,5,14,25.682811737060547,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,0,0.3742167353630066,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,1,8.7403564453125,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,2,-8.317266464233398,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,3,69.5843734741211,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,4,-16.094614028930664,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,5,49.697601318359375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,6,288.537841796875,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,7,33.58205032348633,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,8,13.724555969238281,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,9,-39.5305061340332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,10,-13.310338973999023,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,11,-3.5662007331848145,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,12,0.6386824250221252,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,13,14.864921569824219,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,6,14,22.855106353759766,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,0,5.89516544342041,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,1,-165.48516845703125,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,2,-51.035457611083984,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,3,-28.41013526916504,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,4,-156.64866638183594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,5,34.55179214477539,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,6,33.58205032348633,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,7,524.4315795898438,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,8,-1.4212146997451782,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,9,-3.0262324810028076,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,10,11.053031921386719,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,11,46.367733001708984,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,12,4.85355281829834,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,13,3.7768354415893555,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,7,14,-29.35869598388672,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,0,-16.78761863708496,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,1,-1.4261401891708374,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,2,-3.788226366043091,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,3,21.261491775512695,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,4,8.79701042175293,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,5,-166.48829650878906,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,6,13.724555969238281,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,7,-1.4212146997451782,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,8,588.7897338867188,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,9,-3.5063743591308594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,10,-31.534120559692383,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,11,21.63128089904785,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,12,21.738174438476562,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,13,16.122888565063477,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,8,14,-62.30672073364258,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,0,1.0383366346359253,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,1,-0.05328700691461563,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,2,3.5193889141082764,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,3,-17.998138427734375,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,4,7.208745002746582,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,5,-19.170604705810547,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,6,-39.5305061340332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,7,-3.0262324810028076,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,8,-3.5063743591308594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,9,48.52242660522461,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,10,5.156685829162598,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,11,5.048597812652588,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,12,-11.535726547241211,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,13,-7.932370185852051,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,9,14,-13.77383041381836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,0,-8.287798881530762,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,1,-6.496747970581055,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,2,37.76626968383789,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,3,-2.517686605453491,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,4,12.334684371948242,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,5,-8.339591979980469,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,6,-13.310338973999023,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,7,11.053031921386719,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,8,-31.534120559692383,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,9,5.156685829162598,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,10,84.55803680419922,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,11,1.619521141052246,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,12,6.146765232086182,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,13,-48.71464538574219,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,10,14,66.8984603881836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,0,16.102025985717773,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,1,-25.476816177368164,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,2,1.6309572458267212,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,3,13.377275466918945,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,4,-64.16859436035156,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,5,-46.92319869995117,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,6,-3.5662007331848145,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,7,46.367733001708984,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,8,21.63128089904785,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,9,5.048597812652588,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,10,1.619521141052246,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,11,156.45753479003906,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,12,-14.821566581726074,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,13,20.569997787475586,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,11,14,-41.315513610839844,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,0,-0.3874882459640503,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,1,4.6633734703063965,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,2,14.573993682861328,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,3,-2.5564935207366943,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,4,-2.134810447692871,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,5,-7.084166049957275,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,6,0.6386824250221252,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,7,4.85355281829834,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,8,21.738174438476562,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,9,-11.535726547241211,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,10,6.146765232086182,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,11,-14.821566581726074,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,12,41.76173400878906,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,13,2.043205976486206,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,12,14,35.57930374145508,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,0,10.03441333770752,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,1,12.610539436340332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,2,-22.965730667114258,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,3,11.233186721801758,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,4,3.5604000091552734,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,5,33.551292419433594,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,6,14.864921569824219,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,7,3.7768354415893555,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,8,16.122888565063477,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,9,-7.932370185852051,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,10,-48.71464538574219,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,11,20.569997787475586,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,12,2.043205976486206,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,13,86.00855255126953,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,13,14,-15.210752487182617,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,0,-17.356679916381836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,1,8.726994514465332,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,2,70.36475372314453,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,3,4.412123680114746,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,4,54.9276008605957,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,5,25.682811737060547,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,6,22.855106353759766,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,7,-29.35869598388672,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,8,-62.30672073364258,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,9,-13.77383041381836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,10,66.8984603881836,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,11,-41.315513610839844,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,12,35.57930374145508,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,13,-15.210752487182617,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
+spine,precision,14,14,212.6280517578125,3 6 9 12 15,spine1|spine2|spine3|neck|head,15,79538
