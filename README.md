@@ -211,18 +211,6 @@ placement:
 
 Each sensor id should match the sensor key in the converted dataset. Candidate values can be SMPL joint names or joint ids following the SMPL joint order used by `physics/skeleton.py`.
 
-## Visualization
-
-Export SMPL-compatible prediction tensors from a run:
-
-```bash
-python scripts/visualize_smpl_predictions.py \
-  --run_dir outputs/main_mocap/dip/full/six/known/seed_0 \
-  --frame 0
-```
-
-The visualizer writes mesh or skeleton artifacts depending on which SMPL assets are available in the environment.
-
 ## Documentation
 
 - [Data format](docs/data_format.md)
