@@ -776,8 +776,8 @@ def save_plots(out_dir, epoch_rows, val_rows):
 def main():
     parser = argparse.ArgumentParser(description="Full-dataset orientation-only virtual IMU decoder training.")
     parser.add_argument("--dataset_dir", default="/workspace/datasets/dip_totalcapture_smpl/TotalCapture_Real_60FPS")
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
-    parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
+    parser.add_argument("--c_s_pt", default="configs/constants/dip_sparse6_c_s.json")
+    parser.add_argument("--joint_limits_csv", default="configs/constants/joint_angle_limits.csv")
     parser.add_argument("--window_len", type=int, default=WINDOW_TRAIN_DEFAULT)
     parser.add_argument("--stride", type=int, default=WINDOW_STRIDE_DEFAULT)
     parser.add_argument("--val_ratio", type=float, default=0.2)

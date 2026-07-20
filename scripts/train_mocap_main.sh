@@ -3,9 +3,9 @@ set -euo pipefail
 
 DATASET_DIR="${DATASET_DIR:-/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis}"
 IMU_PROJ_CKPT="${IMU_PROJ_CKPT:-outputs/pretrain/imuproj_dip_sparse6_1024w/imu_proj_best.pt}"
-C_S_PT="${C_S_PT:-pretrained/dip_sparse6_c_s.json}"
-JOINT_LIMITS_CSV="${JOINT_LIMITS_CSV:-pretrained/joint_angle_limits.csv}"
-COMBO_PRIOR_PT="${COMBO_PRIOR_PT:-pretrained/combo_prior_stats.csv}"
+C_S_PT="${C_S_PT:-configs/constants/dip_sparse6_c_s.json}"
+JOINT_LIMITS_CSV="${JOINT_LIMITS_CSV:-configs/constants/joint_angle_limits.csv}"
+COMBO_PRIOR_PT="${COMBO_PRIOR_PT:-configs/constants/combo_prior_stats.csv}"
 
 args=(
   python -m src.train

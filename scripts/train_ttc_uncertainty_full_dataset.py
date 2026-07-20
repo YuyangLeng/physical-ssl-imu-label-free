@@ -2497,8 +2497,8 @@ def save_prediction_debug_outputs(out_dir, model, loader, device, c_s, seq_c_s_m
 def main():
     parser = argparse.ArgumentParser(description="TTC uncertainty-aware distributional pose training, no acceleration.")
     parser.add_argument("--dataset_dir", default="/workspace/datasets/dip_imu/converted_sparse6_belly_pelvis")
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
-    parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
+    parser.add_argument("--c_s_pt", default="configs/constants/dip_sparse6_c_s.json")
+    parser.add_argument("--joint_limits_csv", default="configs/constants/joint_angle_limits.csv")
     parser.add_argument("--window_len", type=int, default=1024)
     parser.add_argument("--stride", type=int, default=512)
     parser.add_argument("--slice_offset", type=int, default=0)

@@ -13,8 +13,10 @@ runs/
 *.pth
 *.ckpt
 !pretrained/
-!pretrained/*.csv
-!pretrained/*.json
 !pretrained/*.md
+!configs/
+!configs/constants/
+!configs/constants/*.csv
+!configs/constants/*.json
 
 PRIVATE_*.md

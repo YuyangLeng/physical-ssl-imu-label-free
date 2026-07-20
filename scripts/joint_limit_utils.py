@@ -252,8 +252,8 @@ def run_one(cfg, args, tensors, base_lower, base_upper):
 def main():
     parser = argparse.ArgumentParser(description="Joint-limit constraint sweep for orientation-only adapter training.")
     parser.add_argument("--dip_pkl", default="/workspace/datasets/dip_totalcapture_smpl/TotalCapture_Real_60FPS/s1_walking2.pkl")
-    parser.add_argument("--c_s_pt", default="pretrained/dip_sparse6_c_s.json")
-    parser.add_argument("--joint_limits_csv", default="pretrained/joint_angle_limits.csv")
+    parser.add_argument("--c_s_pt", default="configs/constants/dip_sparse6_c_s.json")
+    parser.add_argument("--joint_limits_csv", default="configs/constants/joint_angle_limits.csv")
     parser.add_argument("--start", type=int, default=0)
     parser.add_argument("--frames", type=int, default=2048)
     parser.add_argument("--epochs", type=int, default=600)
